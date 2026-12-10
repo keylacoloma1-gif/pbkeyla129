@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Colegio Provincia de Bolívar</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            background: #fff5f5;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #d90000;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .descripcion {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .contenedor {
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .foto {
+            overflow: hidden;
+            border-radius: 12px;
+            border: 3px solid #d90000;
+            background: white;
+            transition: transform 0.4s ease,
+                        box-shadow 0.4s ease;
+        }
+
+        .foto img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        /* Movimiento al pasar el mouse */
+        .foto:hover {
+            transform: translateY(-10px) scale(1.04);
+            box-shadow: 0 12px 25px rgba(180, 0, 0, 0.3);
+        }
+
+        .foto:hover img {
+            transform: scale(1.12);
+        }
+
+        .pie {
+            text-align: center;
+            padding: 12px;
+            color: #b00000;
+            font-weight: bold;
+        }
+
+        .final {
+            text-align: center;
+            color: #c90000;
+            font-weight: bold;
+            margin-top: 30px;
+            font-size: 18px;
+        }
+
+        @media (max-width: 750px) {
+            .galeria {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>NUESTRA GALERÍA</h1>
+
+    <p class="descripcion">
+        Recuerdos, actividades y momentos especiales
+        de nuestra comunidad educativa.
+    </p>
+
+    <div class="galeria">
+
+        <div class="foto">
+            <img src="foto1.jpg" alt="Estudiantes compartiendo alimentos">
+            <div class="pie">Compartiendo momentos</div>
+        </div>
+
+        <div class="foto">
+            <img src="foto2.jpg" alt="Estudiantes participando en una actividad">
+            <div class="pie">Actividades estudiantiles</div>
+        </div>
+
+        <div class="foto">
+            <img src="foto3.jpg" alt="Grupo de estudiantes del colegio">
+            <div class="pie">Compañerismo</div>
+        </div>
+
+        <div class="foto">
+            <img src="foto4.jpg" alt="Estudiantes sembrando una planta">
+            <div class="pie">Cuidado del medio ambiente</div>
+        </div>
+
+        <div class="foto">
+            <img src="foto5.jpg" alt="Estudiantes realizando jardinería">
+            <div class="pie">Trabajo en equipo</div>
+        </div>
+
+        <div class="foto">
+            <img src="foto6.jpg" alt="Actividad de siembra">
+            <div class="pie">Amor por la naturaleza</div>
+        </div>
+
+    </div>
+
+    <p class="final">
+        ¡Cada fotografía guarda un recuerdo especial!
+    </p>
+
+</div>
+
+</body>
+</html>

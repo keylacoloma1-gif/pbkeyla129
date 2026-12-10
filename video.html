@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Video Creativo - Colegio Provincia de Bolívar</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            background: #fff5f5;
+            color: #333;
+        }
+
+        .contenedor {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        h1 {
+            text-align: center;
+            color: #d90000;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .subtitulo {
+            text-align: center;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .separador {
+            width: 100px;
+            height: 4px;
+            background: #d90000;
+            margin: 15px auto 30px;
+            border-radius: 5px;
+        }
+
+        .video-contenedor {
+            width: 100%;
+            max-width: 850px;
+            margin: auto;
+            padding: 10px;
+            background: #d90000;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            max-height: 500px;
+            background: black;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #c90000;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .texto {
+            font-size: 16px;
+            line-height: 1.8;
+            text-align: justify;
+            margin-top: 15px;
+        }
+
+        .mensaje {
+            text-align: center;
+            color: #c90000;
+            font-weight: bold;
+            font-size: 19px;
+            margin-top: 30px;
+        }
+
+        footer {
+            margin-top: 30px;
+            padding: 15px;
+            background: #d90000;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .contenedor {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>VIDEO CREATIVO</h1>
+
+        <p class="subtitulo">
+            Colegio Provincia de Bolívar
+        </p>
+
+        <div class="separador"></div>
+
+        <h2>Conoce nuestra institución</h2>
+
+        <p class="texto">
+            En este espacio compartimos un video especial que
+            representa las actividades, experiencias y momentos
+            importantes de nuestra comunidad educativa.
+        </p>
+
+        <div class="video-contenedor">
+
+            <video controls>
+                <source src="video.mp4" type="video/mp4">
+
+                Tu navegador no puede reproducir este video.
+            </video>
+
+        </div>
+
+        <p class="mensaje">
+            ¡Orgullosos de formar parte del Colegio Provincia de Bolívar!
+        </p>
+
+        <footer>
+            Colegio Provincia de Bolívar
+            <br>
+            Educación, valores y compañerismo.
+        </footer>
+
+    </div>
+
+</body>
+</html>

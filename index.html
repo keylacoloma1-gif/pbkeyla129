@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Colegio Provincia de Bolívar</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            background: #fff5f5;
+            color: #333;
+        }
+
+        .principal {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .bienvenida {
+            background: linear-gradient(135deg, #d90000, #a90000);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,.15);
+        }
+
+        .bienvenida h1 {
+            font-size: 34px;
+            margin: 0 0 15px;
+        }
+
+        .bienvenida p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin: 8px auto;
+            max-width: 800px;
+        }
+
+        .contenido {
+            background: white;
+            margin-top: 25px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,.10);
+        }
+
+        h2 {
+            color: #d90000;
+            border-left: 5px solid #d90000;
+            padding-left: 12px;
+        }
+
+        .texto {
+            font-size: 16px;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        .valores {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .tarjeta {
+            background: #fff1f1;
+            border: 1px solid #f1caca;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            transition: .3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 6px 14px rgba(180,0,0,.18);
+        }
+
+        .tarjeta h3 {
+            color: #c90000;
+        }
+
+        .botones {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .boton {
+            display: inline-block;
+            background: #d90000;
+            color: white;
+            text-decoration: none;
+            padding: 13px 22px;
+            margin: 7px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .boton:hover {
+            background: #990000;
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: #d90000;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 25px;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 650px) {
+            body {
+                padding: 10px;
+            }
+
+            .valores {
+                grid-template-columns: 1fr;
+            }
+
+            .bienvenida h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="principal">
+
+    <section class="bienvenida">
+        <h1>¡BIENVENIDOS!</h1>
+
+        <p><strong>Colegio Provincia de Bolívar</strong></p>
+
+        <p>
+            Un espacio para conocer nuestra historia, nuestras actividades
+            y los momentos que forman parte de nuestra comunidad educativa.
+        </p>
+    </section>
+
+    <section class="contenido">
+        <h2>Conoce nuestra institución</h2>
+
+        <p class="texto">
+            Te damos la bienvenida a la página web del Colegio Provincia
+            de Bolívar. En este sitio encontrarás información sobre nuestra
+            institución, su historia, sus acontecimientos importantes y las
+            actividades realizadas por nuestros estudiantes.
+        </p>
+
+        <p class="texto">
+            Este proyecto tiene como finalidad compartir recuerdos,
+            experiencias y conocimientos que representan una parte
+            importante de nuestra comunidad educativa.
+        </p>
+    </section>
+
+    <section class="contenido">
+        <h2>Nuestros valores</h2>
+
+        <p class="texto">
+            Los valores son fundamentales para nuestra formación y para
+            mantener una buena convivencia dentro y fuera de la institución.
+        </p>
+
+        <div class="valores">
+
+            <div class="tarjeta">
+                <h3>Respeto</h3>
+                <p>
+                    Tratar a todas las personas con consideración
+                    y educación.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Responsabilidad</h3>
+                <p>
+                    Cumplir nuestros deberes y asumir nuestras acciones.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Compañerismo</h3>
+                <p>
+                    Apoyarnos y trabajar juntos para alcanzar nuestras metas.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contenido">
+        <h2>Explora nuestra página</h2>
+
+        <p class="texto">
+            Te invitamos a visitar las diferentes secciones y descubrir
+            más sobre nuestra institución.
+        </p>
+
+        <div class="botones">
+            <a href="historia.html" target="contenido" class="boton">
+                Nuestra historia
+            </a>
+
+            <a href="eventos.html" target="contenido" class="boton">
+                Eventos importantes
+            </a>
+
+            <a href="resena.html" target="contenido" class="boton">
+                Reseñas
+            </a>
+
+            <a href="galeria.html" target="contenido" class="boton">
+                Galería
+            </a>
+
+            <a href="video.html" target="contenido" class="boton">
+                Video creativo
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <h3>Colegio Provincia de Bolívar</h3>
+        <p>Educación, valores y compañerismo.</p>
+        <p>¡Orgullosos de nuestra institución!</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
